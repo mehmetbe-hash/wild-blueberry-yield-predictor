@@ -1,16 +1,9 @@
----
-title: Wild Blueberry Yield Predictor
-emoji: 🫐
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-app_file: app.py
-pinned: false
----
-
 # Wild Blueberry Yield Predictor
 
 Streamlit app for the Kaggle Playground Series **Regression with a Wild Blueberry Yield Dataset** project.
+
+- **Live App:** https://wild-blueberry-yield-predictor.streamlit.app
+- **GitHub Repository:** https://github.com/mehmetbe-hash/wild-blueberry-yield-predictor
 
 ## Model Summary
 - **Best Model:** `HistGradientBoostingRegressor` (saved as `model_hgb.joblib`)
@@ -21,3 +14,4 @@ Streamlit app for the Kaggle Playground Series **Regression with a Wild Blueberr
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+```
